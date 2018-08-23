@@ -23,4 +23,4 @@ We will be using the thony editor to type in, run and degub our sense hat progra
 * Temperature, Humidity, angle and accelorameter (detects movement)
 * Small 'joystick' and integrated push button
 
-Since we do not have physical sense hat boards, we will be using the emulator
+NOTE: Since we do not have physical sense hat boards, we will be using the emulator
