@@ -20,7 +20,11 @@ We will be using the thony editor to type in, run and degub our sense hat progra
 
 * An add-on board that fits onto the GIO (General Input Output) pins of the raspberry pi
 * Has an 8x8 RGB LED matrix
-* Temperature, Humidity, angle and accelorameter (detects movement)
+* Has the following sensors: Gyroscope, Accelerometer, Magnetometer, Temperature, Barometric pressure, Humidity
 * Small 'joystick' and integrated push button
 
 NOTE: Since we do not have physical sense hat boards, we will be using the emulator
+
+## More resources
+
+[Raspberry Pi Sense Hat Lesson](https://projects.raspberrypi.org/en/projects/getting-started-with-the-sense-hat)
