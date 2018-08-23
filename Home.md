@@ -1,10 +1,10 @@
-Learning Objectives
+## Learning Objectives
 
 * Setup your pi to edit and run Python code the controls the Sense Hat
 * Learn basic Python programming yo display scrolling text on the Sense Hat
 * Understand some best practices when it comes to coding in Python and in general
 
-What you need to do to get started?
+## What you need to do to get started?
 
 * Setup your Pi
 * login with username = 'pi'
@@ -14,7 +14,7 @@ What you need to do to get started?
 
 We will be using the thony editor to type in, run and degub our sense hat programs.
 
-So, what is a Sense Hat?
+## So, what is a Sense Hat?
 
 ![](https://cdn.antratek.nl/media/product/f60/raspberry-pi-sense-hat-rpi-sensehat-715.png)
 
@@ -24,5 +24,3 @@ So, what is a Sense Hat?
 * Small 'joystick' and integrated push button
 
 Since we do not have physical sense hat boards, we will be using the emulator
-
-# Learning Objectives
