@@ -27,4 +27,4 @@ NOTE: Since we do not have physical sense hat boards, we will be using the emula
 
 ## More resources
 
-[Raspberry Pi Sense Hat Lesson](https://projects.raspberrypi.org/en/projects/getting-started-with-the-sense-hat)
+* [Raspberry Pi Sense Hat Lesson](https://projects.raspberrypi.org/en/projects/getting-started-with-the-sense-hat)
