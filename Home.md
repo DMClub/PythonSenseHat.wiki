@@ -12,10 +12,11 @@ We will be using the thony editor to type in, run and degub our sense hat progra
 
 So, what is a Sense Hat?
 
+![](https://cdn.antratek.nl/media/product/f60/raspberry-pi-sense-hat-rpi-sensehat-715.png)
+
 * An add-on board that fits onto the GIO (General Input Output) pins of the raspberry pi
-* Contains
-a 8xx RGB LED matrix
-*
+* Has an 8x8 RGB LED matrix
+* Temperature, Humidity, angle and accelorameter (detects movement)
 
 Since we do not have physical sense hat boards, we will be using the emulator
 
