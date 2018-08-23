@@ -1,4 +1,8 @@
-Welcome to the PythonSenseHat wiki!
+Learning Objectives
+
+* Setup your pi to edit and run Python code the controls the Sense Hat
+* Learn basic Python programming yo display scrolling text on the Sense Hat
+* Understand some best practices when it comes to coding in Python and in general
 
 What you need to do to get started?
 
