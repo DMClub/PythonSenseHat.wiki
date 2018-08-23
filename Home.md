@@ -17,6 +17,7 @@ So, what is a Sense Hat?
 * An add-on board that fits onto the GIO (General Input Output) pins of the raspberry pi
 * Has an 8x8 RGB LED matrix
 * Temperature, Humidity, angle and accelorameter (detects movement)
+* Small 'joystick' and integrated push button
 
 Since we do not have physical sense hat boards, we will be using the emulator
 
