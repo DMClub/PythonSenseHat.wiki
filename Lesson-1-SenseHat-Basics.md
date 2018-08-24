@@ -107,3 +107,4 @@ sense.show_message(randomSaying, text_colour=RED, back_colour=BLUE, scroll_speed
 
 ### Resources:
 * [Raspberry Pi Sense Hat Lesson](https://projects.raspberrypi.org/en/projects/getting-started-with-the-sense-hat)
+* [Sense Hat API](https://pythonhosted.org/sense-hat/api/)
