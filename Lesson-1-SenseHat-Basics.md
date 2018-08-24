@@ -71,8 +71,9 @@ Should adhere to the camelCase naming convention - first letter is lower-case, n
 defaultBackgroundColor = RED
 ```
 
-###No 'magic text' or 'magic numbers' in your code
-What is 'magic text' or 'magic numbers'? They are a piece of code that is not dynamic. When the requirements change, you will have to come back to your code and find and re-code all your hard coded stuff. Not a good thing to do. 
+### No 'magic text' or 'magic numbers' in your code
+
+What is 'magic text' or 'magic numbers'? They are a piece of code that is not dynamic, also called 'hard-coded value'. When the requirements change, you will have to come back to your code and find and re-code all your hard coded stuff. Not a good thing to do. 
 
 Any piece of code should be written with the intent that you never have to search through your code when something can be defined with a variable. Then when a specification changes, you just have to update the variable.
 
