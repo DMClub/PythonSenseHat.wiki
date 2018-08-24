@@ -29,7 +29,7 @@ NOTE: Since we do not have physical sense hat boards, we will be using the emula
 
 * [Sense Hat API](https://pythonhosted.org/sense-hat/api/)
 * [Raspberry Pi Sense Hat Lesson](https://projects.raspberrypi.org/en/projects/getting-started-with-the-sense-hat)
-* [Online emulator for the Sense Hat with lessons](https://trinket.io/sense-hat)
 * [Lesson: Countdown Timer](https://codeclubprojects.org/en-GB/sense-hat/countdown-timer/)
 * [Lesson: Rainbow Predictor](https://codeclubprojects.org/en-GB/sense-hat/rainbow-predictor/)
 * [Various lesson plans for the Sense Hat](https://projects.raspberrypi.org/en/projects?hardware[]=sense-hat)
+* [Online emulator for the Sense Hat with lessons](https://trinket.io/sense-hat)
