@@ -12,7 +12,7 @@
 * type 'startx' to get to the Pi GUI
 * Navigate to 'Raspberry Icon' >> Programming >> Thony Editor to get to the Python editor
 
-We will be using the thony editor to type in, run and degub our sense hat programs.
+We will be using the thony editor to type in, run and debug our sense hat programs.
 
 ## So, what is a Sense Hat?
 
